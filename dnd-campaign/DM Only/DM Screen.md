@@ -8,6 +8,7 @@ kanban-plugin: board
 
 - [ ] [[Monster Knowledge]]
 - [ ] [[Ability Checks]]
+- [ ] [[Social Checks]]
 
 
 ## Conditions
@@ -16,6 +17,8 @@ kanban-plugin: board
 - [ ] [[Invisible]]
 - [ ] [[Grappled]]
 - [ ] [[Prone]]
+- [ ] [[Restrained]]
+- [ ] [[Exhaustion]]
 
 
 ## Misc Combat
@@ -24,6 +27,7 @@ kanban-plugin: board
 - [ ] [[Throwing Characters]]
 - [ ] [[Grappling]]
 - [ ] [[Shoving]]
+- [ ] [[Armour]]
 
 
 ## Spellcasting
@@ -38,10 +42,16 @@ kanban-plugin: board
 - [ ] [[Travel | Travel Cost]]
 
 
+## Generators
+
+- [ ] [Name Generator](https://www.dndnamegenerator.io/)
+- [ ] [Shop Generator](https://dnd.rechner-hub.de/merchant/)
+
+
 
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false]}
 ```
 %%

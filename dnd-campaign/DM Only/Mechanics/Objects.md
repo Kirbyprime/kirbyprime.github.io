@@ -26,3 +26,15 @@
 **Objects and Damage Types**: Objects are immune to [poison](https://roll20.net/compendium/dnd5e/Rules:Combat?expansion=34047#toc_50) and psychic damage. You might decide that some damage types are more effective against a particular object or substance than others. For example, bludgeoning damage works well for smashing things but not for cutting through rope or leather. Paper or cloth objects might be vulnerable to fire and lightning damage. A pick can chip away stone but can’t effectively cut down a tree. As always, use your best judgment.
 
 **Damage Threshold**: Big objects such as castle walls often have extra resilience represented by a damage threshold. An object with a damage threshold has immunity to all damage unless it takes an amount of damage from a single attack or effect equal to or greater than its damage threshold, in which case it takes damage as normal. Any damage that fails to meet or exceed the object’s damage threshold is considered superficial and doesn’t reduce the object’s hit points.
+
+## Bending
+
+Instead of an attack, this is attempting to bend something with force. This takes considerable time and force and is meant to be done out of combat. If done in combat, it is treated as concentration and takes 3 turns to complete.
+
+| Material Type | Check     | DC  |
+| ------------- | --------- | --- |
+| Wood          | Athletics | 15  |
+| Stone         | Athletics | 20  |
+| Iron, Steel   | Athletics | 25  |
+| Mithral       | Athletics | 30  |
+| Adamantine    | Athletics | 35  | 

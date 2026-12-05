@@ -2,9 +2,9 @@
 | Type       | Encounter |
 | ---------- | --------- |
 | Status     | Ready     |
-| Location   | Random   |
-| Difficulty | Low  |
-| Experience | 900          |
+| Location   | Random    |
+| Difficulty | Low       |
+| Experience | 900       | 
 
 ## Setup
 2 hooded monks walk past the party. As the party passes, one of the monks mentions to the other that one in the party appears to be Qing be betrayer. The other monk is shocked and "psi-jumps" in front of the party and confronts Qing the 2nd telling him to return the honoured Tressym (that went missing when Qing left) that he stole when he left the Creche. 
